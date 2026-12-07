@@ -1,8 +1,8 @@
 class Waharness < Formula
   desc "Zero-Rated AI Agent Terminal and Remote Execution Engine over WhatsApp"
   homepage "https://github.com/r0bledas/WaHarness"
-  url "https://github.com/r0bledas/WaHarness/archive/refs/tags/v1.2.5.tar.gz"
-  sha256 "e1d714e260884c4eda4a528997868579da898e9bce2dbc397f699a96d8f019f2"
+  url "https://github.com/r0bledas/WaHarness/archive/refs/tags/v1.2.6.tar.gz"
+  sha256 "a72e871a1e6e4c93285de2bfeac0b5905693d0f29b788c15196c001e4f603ce9"
   license "MIT"
 
   depends_on "node"
